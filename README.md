@@ -49,12 +49,12 @@ I use **OpenSpec and Superpowers** for spec-driven development, equip coding age
 
 ## 📈 Key Projects & Highlights
 
-#### 🔹 Sentinel HR · RAG for internal policy Q&A
+#### 🔹 <a href="https://github.com/lowkeylurker/sentinel">Sentinel HR · RAG for internal policy Q&A</a>
 
 - Uses hybrid search in Qdrant and filters policies by user role and validity.
 - Cites source passages and uses a **200-case evaluation suite** to measure retrieval and answer quality.
 
-#### 🔹 QueryGuard · Text-to-SQL and database action agent
+#### 🔹 <a href="https://github.com/lowkeylurker/langgraph-sql-operator">QueryGuard · Text-to-SQL and database action agent</a>
 
 A natural-language interface for querying and updating SQLite, built with Python, FastAPI, and LangGraph.
 
@@ -64,12 +64,12 @@ A natural-language interface for querying and updating SQLite, built with Python
 - **Human-in-the-loop** — Pauses before executing a write so the user can approve, reject, or edit and approve the proposed SQL.
 - **Checkpointing and streaming** — Saves state by conversation thread so paused workflows can resume and streams workflow progress to the UI via server-sent events.
 
-#### 🔹 Nexcart · E-commerce with an AI shopping advisor
+#### 🔹 <a href="https://github.com/lowkeylurker/nexcart">Nexcart · E-commerce with an AI shopping advisor</a>
 
 - Combines a storefront, an admin portal, and a NestJS backend for inventory and orders.
 - Uses **Gemini and pgvector** to recommend catalog products based on shoppers' preferences.
 
-<b>🔹 Traffic IOC · Traffic DW & AI congestion forecasting </b><i>(Web Developer - Grade: 9.5/10)</i>
+<b>🔹 <a href="https://github.com/lowkeylurker/traffic-ioc">Traffic IOC · Traffic DW & AI congestion forecasting</a> </b><i>(Sofftware Developer - Grade: 9.5/10)</i>
 
 - Focused on **web application development** for a smart traffic management capstone. The app presents live traffic maps, traffic analytics, and congestion forecasts.
 - Optimized **Mapbox GL JS** rendering with on-demand vector tiles. The GeoJSON path filters segments by viewport and caps rendering at **12,000 road segments at the default zoom**, rising to **26,000** at higher zoom levels.
@@ -83,9 +83,9 @@ A natural-language interface for querying and updating SQLite, built with Python
 ## 🔥 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=lowkeylurker&amp;hide_title=false&amp;hide_rank=false&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=false&amp;theme=tokyonight&amp;locale=en&amp;hide_border=false&amp;order=1" height="150" alt="LowkeyLurker's GitHub activity stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=lowkeylurker&amp;locale=en&amp;hide_title=false&amp;layout=compact&amp;card_width=320&amp;langs_count=5&amp;theme=tokyonight&amp;hide_border=false&amp;order=2" height="150" alt="LowkeyLurker's top languages on GitHub">
-  <img src="https://streak-stats.demolab.com?user=lowkeylurker&amp;locale=en&amp;mode=daily&amp;theme=tokyonight&amp;hide_border=false&amp;border_radius=5&amp;order=3" height="200" alt="LowkeyLurker's GitHub contribution streak">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=lowkeylurker&amp;hide_title=false&amp;hide_rank=false&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=false&amp;theme=transparent&amp;locale=en&amp;hide_border=false&amp;order=1" height="150" alt="LowkeyLurker's GitHub activity stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=lowkeylurker&amp;locale=en&amp;hide_title=false&amp;layout=compact&amp;card_width=320&amp;langs_count=5&amp;theme=transparent&amp;hide_border=false&amp;order=2" height="150" alt="LowkeyLurker's top languages on GitHub">
+  <img src="https://streak-stats.demolab.com?user=lowkeylurker&amp;locale=en&amp;mode=daily&amp;theme=transparent&amp;hide_border=false&amp;border_radius=5&amp;order=3" height="200" alt="LowkeyLurker's GitHub contribution streak">
 </div>
 
 ---
