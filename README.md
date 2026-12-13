@@ -93,7 +93,3 @@ A natural-language interface for querying and updating SQLite, built with Python
 ## 📫 Connect with me
 
 💬 I'm interested in conversations about RAG evaluation, agent design, and applying AI to real products. Find me on [GitHub @lowkeylurker](https://github.com/lowkeylurker).
-
----
-
-<p align="center"><em>Build AI systems that users can inspect, evaluate, and control.</em></p>
